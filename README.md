@@ -1,0 +1,2 @@
+# Security-Operation-Centre-Framework-for-Critical-Infrastructure
+This GitHub project is designed to be a "living" technical portfolio that demonstrates your ability to operate as a Senior SOC Analyst  who prioritizes proactive defense over reactive alert-clearing. By referencing the historical context of the critical infrastructure sector, this repository showcases your strategic value to a team like Cyderes.
